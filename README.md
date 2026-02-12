@@ -61,8 +61,12 @@ Average trade size - Win rate - Profitability indicator
 
 Analyzed regime-based differences in performance and behavior.
 
-Included: - Risk-adjusted returns - Confidence intervals - Tail risk
-analysis - Drawdown evaluation - Regime transition effects
+Included: 
+- Risk-adjusted returns
+- Confidence intervals
+- Tail risk analysis
+- Drawdown evaluation
+- Regime transition effects
 
 Built a next-day profitability prediction model using sentiment and
 behavioral features. Also tested volatility prediction since volatility
@@ -83,6 +87,7 @@ Risk-adjusted performance contrasts with raw returns to show that
 Volatility matters. Not on its own, sentiment is not a powerful predictive signal, but in combination with Behavioral features it provides, offer a moderate predictive power.
 
 Volatility prediction seems to be much more stable compared to pure return prediction.
+
 ------------------------------------------------------------------------
 
 ## Strategy Ideas
